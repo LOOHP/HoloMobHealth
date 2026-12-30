@@ -366,7 +366,7 @@ public class HoloMobHealth extends JavaPlugin {
     public void onEnable() {
         plugin = this;
 
-        exactMinecraftVersion = Bukkit.getVersion().substring(Bukkit.getVersion().indexOf("(") + 5, Bukkit.getVersion().indexOf(")"));
+        exactMinecraftVersion = Bukkit.getVersion().substring(Bukkit.getVersion().indexOf("(") + 5, Bukkit.getVersion().indexOf(")")).split(" ", 2)[0];
         version = MCVersion.resolve();
 
         getServer().getPluginManager().registerEvents(new Debug(), this);
